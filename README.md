@@ -8,6 +8,17 @@ RepeatModeler discovers transposable element families in genome assemblies and b
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+RepeatModeler 2.0.9 ships in the Linux amd64 Dfam TETools 2.0 environment. Name a program after the launcher to select one of these common utilities.
+
+- **Repeat families** — `RepeatModeler` is the default for family discovery. `BuildDatabase` builds input databases and `RepeatClassifier` classifies consensus families.
+- **Libraries and screening** — `famdb.py` handles FamDB data and `RepeatMasker` screens sequences.
+- **Additional repeat utilities** — `LTRPipeline`, `Refiner`, `TRFMask`, `RepeatScout`, `LTR_retriever`, `rmblastn` and `trf` are included.
+- **Sequence files** — `faToTwoBit`, `twoBitInfo` and `twoBitToFa` handle twoBit files.
+
+The image contains the Dfam 4.0 root and curated consensus partition files supplied by TETools. RepBase and project genomes are separate.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
